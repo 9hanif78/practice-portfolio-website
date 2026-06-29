@@ -10,15 +10,19 @@ const Contact = () => {
           <div className="contact-box">
             <h4>Email</h4>
             <p>
-              <a href="mailto:example@mail.com" data-cursor="disable">
-                example@mail.com
+              <a href="mailto:9hanif78@gmail.com" data-cursor="disable">
+                9hanif78@gmail.com
               </a>
             </p>
             <h4>Phone</h4>
             <p>
-              <a href="tel:+9199999999" data-cursor="disable">
-                +91 99999 99999
+              <a href="tel:+923039607737" data-cursor="disable">
+                +92 303 9607737
               </a>
+            </p>
+            <h4>Location</h4>
+            <p style={{ color: "#adacac", fontWeight: 200, marginTop: "3px" }}>
+              Tank, KPK, Pakistan
             </p>
           </div>
           <div className="contact-box">
@@ -58,10 +62,10 @@ const Contact = () => {
           </div>
           <div className="contact-box">
             <h2>
-              Designed and Developed <br /> by <span>Moncy Yohannan</span>
+              Designed and Developed <br /> by <span>Hanif Khan</span>
             </h2>
             <h5>
-              <MdCopyright /> 2024
+              <MdCopyright /> 2026
             </h5>
           </div>
         </div>

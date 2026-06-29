@@ -15,43 +15,37 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>JavaScript Fundamentals & Practice</h4>
+                <h5>Self-Directed Coder</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2023 - 2024</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Sharpened core programming and JavaScript fundamentals by solving 250+ practice problems covering ES6+, closures, asynchronous programming, and advanced array/object methods.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>B.S. in Computer Science</h4>
+                <h5>Gomal University</h5>
               </div>
-              <h3>20XX</h3>
+              <h3>2024 - 2028</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Acquiring theoretical foundations in software development. Relevant coursework includes Object-Oriented Programming (OOP), Software Engineering, and Operating Systems.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Position In Company</h4>
-                <h5>Company Name</h5>
+                <h4>Frontend Developer React + JS</h4>
+                <h5>Personal Projects & Open Source</h5>
               </div>
-              <h3>NOW</h3>
+              <h3>PRESENT</h3>
             </div>
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim
-              labore sit non ipsum temporibus quidem, deserunt eaque officiis
-              mollitia ratione suscipit repellat.
+              Designing and building modular, responsive frontend applications with React.js, Redux Toolkit, and REST API integration, owning features from UI mockup to state flow.
             </p>
           </div>
         </div>
